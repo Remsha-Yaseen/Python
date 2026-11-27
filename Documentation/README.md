@@ -18,4 +18,4 @@ Python fundamentals, covering core syntax, data types, string manipulation, func
 Object-Oriented Programming, teaching classes, attributes, methods, dunder functions, and object composition.
 
   * [classes-and-objects.md](./classes-and-objects.md) — Comprehensive guide on Python classes, attributes, dynamic manipulation, dunder methods, object composition, and `datetime` integration.
-  * - [object-oriented-programming.md](./object-oriented-programming.md) — Comprehensive guide on OOP principles, encapsulation, name mangling, `@property`, inheritance, polymorphism, `abc`, `__repr__`, custom exceptions, and type hints.
+  * [object-oriented-programming.md](./object-oriented-programming.md) — Comprehensive guide on OOP principles, encapsulation, name mangling, `@property`, inheritance, polymorphism, `abc`, `__repr__`, custom exceptions, and type hints.
