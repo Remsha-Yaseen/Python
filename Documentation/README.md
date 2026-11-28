@@ -19,3 +19,9 @@ Object-Oriented Programming, teaching classes, attributes, methods, dunder funct
 
   * [classes-and-objects.md](./classes-and-objects.md) — Comprehensive guide on Python classes, attributes, dynamic manipulation, dunder methods, object composition, and `datetime` integration.
   * [object-oriented-programming.md](./object-oriented-programming.md) — Comprehensive guide on OOP principles, encapsulation, name mangling, `@property`, inheritance, polymorphism, `abc`, `__repr__`, custom exceptions, and type hints.
+
+
+### 🔹Module 3: Data Structures & Algorithms
+  Module 3 covers Big O complexity, problem-solving workflows, and core data structures—lists, stacks, queues, linked lists, hash maps, and sets.
+  
+  * [data-structures.md](./data-structures.md) — Comprehensive guide on Big O complexity, problem-solving steps, lists, stacks, queues, linked lists, hash maps, sets, and collision handling.
