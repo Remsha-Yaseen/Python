@@ -25,3 +25,5 @@ Object-Oriented Programming, teaching classes, attributes, methods, dunder funct
   Module 3 covers Big O complexity, problem-solving workflows, and core data structures—lists, stacks, queues, linked lists, hash maps, and sets.
   
   * [data-structures.md](./data-structures.md) — Comprehensive guide on Big O complexity, problem-solving steps, lists, stacks, queues, linked lists, hash maps, sets, and collision handling.
+
+* [recursion.md](./recursion.md) — Comprehensive guide on recursive functions, base and recursive cases, call stack unwinding, execution order, and recursive list building.
