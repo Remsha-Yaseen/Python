@@ -29,5 +29,5 @@ Object-Oriented Programming, teaching classes, attributes, methods, dunder funct
 * [recursion.md](./recursion.md) — Comprehensive guide on recursive functions, base and recursive cases, call stack unwinding, execution order, and recursive list building.
 
 * [searching-and-sorting.md](./searching-and-sorting.md) — Comprehensive guide on Linear Search, Binary Search, divide-and-conquer, and Merge Sort complexities.
-* 
- * [graphs-and-trees.md](./graphs-and-trees.md) — Comprehensive guide on graph types, BFS/DFS, adjacency representations, trees, BSTs, tries, priority queues, and Python `heapq`.
+
+* [graphs-and-trees.md](./graphs-and-trees.md) — Comprehensive guide on graph types, BFS/DFS, adjacency representations, trees, BSTs, tries, priority queues, and Python `heapq`.
