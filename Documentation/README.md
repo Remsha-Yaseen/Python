@@ -2,7 +2,7 @@
 
 This repository is structured into logical modules tracking my progress through the JavaScript curriculum. Each folder contains dedicated documentation and practical challenge files.
 
----
+------------
 
 
 
