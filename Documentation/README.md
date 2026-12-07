@@ -31,3 +31,5 @@ Object-Oriented Programming, teaching classes, attributes, methods, dunder funct
 * [searching-and-sorting.md](./searching-and-sorting.md) — Comprehensive guide on Linear Search, Binary Search, divide-and-conquer, and Merge Sort complexities.
 
 * [graphs-and-trees.md](./graphs-and-trees.md) — Comprehensive guide on graph types, BFS/DFS, adjacency representations, trees, BSTs, tries, priority queues, and Python `heapq`.
+
+* [dynamic-programming.md](./dynamic-programming.md) — Comprehensive guide on dynamic programming principles, memoization, tabulation, space optimization, coin change, and real-world use cases.
