@@ -24,7 +24,8 @@
               if coin <= i:
                   dp[i] = min(dp[i], dp[i - coin] + 1)
       return dp[amount] if dp[amount] != float('inf') else -1
-  ```
+  ```python
+
 
 
 * Complexity: $O(\text{amount} \times \text{number\_of\_coins})$ time and $O(\text{amount})$ auxiliary space.
