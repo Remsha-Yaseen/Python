@@ -4,8 +4,6 @@ This repository is structured into logical modules tracking my progress through 
 
 ------------
 
-
-
 ### 🔹Module 1: Python Fundamentals
 Python fundamentals, covering core syntax, data types, string manipulation, functions, and control flow logic.
 
